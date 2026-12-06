@@ -6,7 +6,7 @@
 
 **Architecture:** Node 単体プロセス（`node:http` + `node:sqlite`）。Google（Classroom/Calendar）は operator の refresh token で REST 直叩き。フロントは `public/` の素の HTML/JS（ビルドなし）。純粋ロジック（タイトル解析・本文組み立て・資料と予定の紐づけ）は `lib/` に分離して単体テスト。
 
-**Tech Stack:** Node >= 22.5（`node:sqlite`, `node:test`, global `fetch`）。npm 依存なし。
+**Tech Stack:** Node >= 22.13（`node:sqlite`, `node:test`, global `fetch`）。npm 依存なし。
 
 **Spec:** `docs/2026-11-20-report-web-design.md`
 
@@ -37,7 +37,7 @@
 ### Task 1: リポジトリ準備・タイトル系共通化の土台
 
 **Files:**
-- Create: `.gitignore`, `package.json`（`"type": "commonjs"` のまま、`scripts.test = "node --test test/"`, `engines.node = ">=22.5"` を追加）
+- Create: `.gitignore`, `package.json`（`"type": "commonjs"` のまま、`scripts.test = "node --test test/"`, `engines.node = ">=22.13"` を追加）
 - Create: `lib/config.js`
 
 **Interfaces:**

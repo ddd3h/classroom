@@ -36,7 +36,7 @@
   - スコープ: classroom.courses.readonly / classroom.courseworkmaterials / classroom.topics / calendar.readonly / calendar.events
 - OpenCode Go: `https://opencode.ai/inference/go/v1/chat/completions`（OpenAI 互換）。`x-opencode-session` ヘッダ（報告ごとに安定 ID）と独自 User-Agent が必須。キーは `.env` の `OPENCODE_API_KEY`。モデル名は env `LLM_MODEL`（既定 `deepseek-v4.1-flash`）で差し替え可能にする（Go の利用規約上グレーなため）
 - 自前サーバに置く。OS 未確認 → Node 単体起動と Dockerfile の両方を用意
-- Node >= 22.5（`node:sqlite` 使用）。外部 npm 依存なし
+- Node >= 22.13（`node:sqlite` 使用）。外部 npm 依存なし
 - タイムゾーンは Asia/Tokyo 固定
 
 ## アプローチ
