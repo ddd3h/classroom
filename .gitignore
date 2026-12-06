@@ -1,0 +1,24 @@
+# secrets / runtime data
+.env
+.env.*
+!.env.example
+client_secret.json
+token.json
+secrets/
+data/
+*.db
+*.db-*
+node_modules/
+.node/
+ff-profile/
+driver.log
+*.log
+*.png
+.DS_Store
+
+# generated / internal
+.superpowers/
+restructure-plan*.tsv
+setup-command.txt
+deploy/origin.pem
+deploy/origin.key

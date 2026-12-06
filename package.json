@@ -1,0 +1,14 @@
+{
+  "name": "classroom-bot",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "puppeteer-core": "^25.9.0"
+  },
+  "scripts": {
+    "test": "node --test --test-timeout=20000 test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

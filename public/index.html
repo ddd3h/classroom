@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指導報告</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand">指導報告</a>
+  <label class="who">講師
+    <select id="teacher"></select>
+  </label>
+  <a href="#/settings" class="gear" aria-label="設定">設定</a>
+</header>
+<div id="reauth" class="banner" hidden>
+  <strong>Google の再認証が必要です</strong>（7日ごとに必要です）
+  <ol>
+    <li><button id="reauthStart" type="button">Google を開く</button> → 連携する Google アカウントで「許可」</li>
+    <li>「接続できません」と出たページの<b>アドレスバーの URL</b>をコピー</li>
+    <li><input id="reauthUrl" placeholder="http://127.0.0.1:53682/?state=...&code=..."> <button id="reauthFinish" type="button">完了</button></li>
+  </ol>
+  <p id="reauthMsg" class="msg"></p>
+</div>
+<main id="view"></main>
+<div id="toast" class="toast" hidden></div>
+<script src="subjects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
